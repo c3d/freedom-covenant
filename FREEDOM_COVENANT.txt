@@ -12,8 +12,9 @@ motto, "Liberté, Égalité, Fraternité".
 Freedom has always been under attack, and this goes way beyond Free Software.
 The natural tendency of human beings is to grab power, and achieving that
 objective very often requires, in the mind of the power grabber, the restriction
-of freedom of others. From shrink-wrap licenses to dictatorial regimes, the same
-principle applies in a continuum: restricting someone's freedom to gain power.
+of the freedom of others. From shrink-wrap licenses to dictatorial regimes, the
+same principle applies in a continuum: restricting someone's freedom to gain
+power.
 This friction between the liberties of different individuals is where most
 conflicts come from.
 
@@ -109,7 +110,7 @@ believe to be true, irrespective of what others may think about it.
 If you are in a position where you cannot say what you truly believe, your
 liberty has already been infringed upon. It is already way past time to find the
 courage to speak up. Be ready for the consequences, because those who reveal
-inconvenient truths are not welcome by those who need silence to preserve
+inconvenient truths are not welcomed by those who need silence to preserve
 their own power. This is one of the prices to pay for freedom.
 
 Like all others, this principle is subject to principle 0. You may choose to
@@ -123,7 +124,7 @@ others, following the same guiding principle, may still end up with a different
 or even opposite belief. Speaking the truth requires remaining open to the truth
 at all times, and therefore being ready to change your mind.
 
-The right to shout "fire" in a crowded theater is often cited as an example of
+The right to shout "fire" in a crowded theater is often cited as an example of a
 limit to free speech. But if there is a fire, you should feel obligated to shout
 "fire" even if this may cause a panic and other harm.
 
@@ -155,8 +156,8 @@ As a result, there are two equally bad ways to deal with feelings: bottling them
 up, or treating them as universal facts.
 
 Bottling feelings up is bad, because it will lead you to behaviors that will
-appear erratic or hard to understand to others. In doing so, you deprive them of
-facts that are actually relevant in their interaction with you.
+appear erratic or hard for others to understand. In doing so, you deprive them
+of facts that are actually relevant in their interaction with you.
 
 On the other hand, your feelings are not universally acceptable facts. They are
 personal emotions that others may not feel at all. This includes feelings such
